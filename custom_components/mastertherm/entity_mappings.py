@@ -1054,6 +1054,7 @@ ENTITY_TYPES_MAP: dict = {
         has_entity_name=True,
         translation_key="drive_power",
         device_class=SensorDeviceClass.POWER,
+        state_class=SensorStateClass.MEASUREMENT,
         native_unit_of_measurement=UnitOfPower.KILO_WATT,
         suggested_unit_of_measurement=UnitOfPower.KILO_WATT,
     ),
