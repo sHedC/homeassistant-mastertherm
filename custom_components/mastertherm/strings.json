@@ -105,6 +105,12 @@
             "drive_power": {
               "name": "Compressor power"
             },
+            "heating_capacity": {
+              "name": "Heating Capacity"
+            },
+            "power_input": {
+              "name": "Power Input"
+            },
             "condensing_temp": {
               "name": "Condensing_temp"
             },
